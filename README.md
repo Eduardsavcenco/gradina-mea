@@ -1,3 +1,11 @@
-# StepTrack
+# Grădina mea
 
-StepTrack este o aplicație mobilă pentru monitorizarea activității fizice zilnice. Aplicația permite numărarea pașilor, afișarea distanței parcurse și vizualizarea statisticilor. Utilizatorul poate configura obiectivul zilnic și personaliza interfața aplicației.
+Aplicația „Grădina mea” este destinată organizării și îngrijirii plantelor din grădină.
+
+## Funcțiile aplicației
+
+- Adăugarea plantelor.
+- Gestionarea informațiilor despre plante.
+- Planificarea activităților de îngrijire.
+- Organizarea programului de udare.
+- Monitorizarea dezvoltării plantelor.
