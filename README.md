@@ -36,3 +36,9 @@ activităților de îngrijire a acestora.
 
 Proiectul se află în etapa de proiectare
 și documentare.
+
+## Dezvoltarea ulterioară
+
+- Implementarea notificărilor pentru udarea plantelor.
+- Îmbunătățirea interfeței aplicației.
+- Adăugarea calendarului de îngrijire a plantelor.
